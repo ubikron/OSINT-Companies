@@ -25,7 +25,7 @@ Tools designed to support end-to-end investigations, link analysis, capture, or 
 | Logo | Name | Country | Website | Founded | Founder(s) |
 |:-:|:-|:-|:-|:-:|:-|
 | <img src="images/OSINT_Industries.jpeg" height="40"> | OSINT Industries | United Kingdom | https://www.osint.industries | 2023 | Nathaniel Fried |
-| <img src="images/UserSearch.jpeg" height="40"> | UserSearch | United Kingdom | https://usersearch.ai | 2014 | Lee Lewis |
+| <img src="images/UserSearch.jpeg" height="40"> | UserSearch | United Kingdom | https://usersearch.com/ | 2014 | Lee Lewis |
 | <img src="images/Epieos.jpeg" height="40"> | Epieos | France | https://epieos.com | 2019 | Sylvain Hajri |
 | <img src="images/Predicta_Search.jpeg" height="40"> | Predicta Search | France | https://predictalab.fr | 2023 | Baptiste Robert |
 | <img src="images/Hunter_io.jpeg" height="40"> | Hunter.io | France | https://hunter.io | 2015 | Antoine Finkelstein, François Grante |
